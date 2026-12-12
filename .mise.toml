@@ -1,0 +1,8 @@
+[settings]
+lockfile = true
+lockfile_platforms = ["macos-arm64", "linux-x64"]
+
+[tools]
+rust = { version = "1.100.1", components = ["clippy", "rustfmt"] }
+cargo-audit = "0.23.0"
+prek = { version = "0.6.1", postinstall = "prek install" }
